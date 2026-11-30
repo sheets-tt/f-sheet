@@ -5,4 +5,4 @@ mkdocs-include-markdown-plugin==7.3.2
 # Clic para ampliar las capturas del manual.
 mkdocs-glightbox==0.5.3
 # Dependencia de mkdocs-material: fijada para no caer en versiones con vulnerabilidades (OSV).
-pymdown-extensions==13.1
+pymdown-extensions==13.1.2
